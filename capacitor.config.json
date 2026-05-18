@@ -1,0 +1,9 @@
+{
+  "appId": "suryashakti.app",
+  "appName": "Surya Shakti",
+  "webDir": "dist",
+  "server": {
+    "hostname": "gen-lang-client-0132092889.firebaseapp.com",
+    "androidScheme": "https"
+  }
+}

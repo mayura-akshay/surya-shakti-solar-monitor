@@ -1,0 +1,8 @@
+{
+  "name": "Surya-Shakti Solar Monitor",
+  "description": "A high-contrast personal energy dashboard for solar-enabled homes to track generation vs consumption.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

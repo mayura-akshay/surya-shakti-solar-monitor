@@ -1,0 +1,43 @@
+{
+  "entities": {
+    "DailyLog": {
+      "title": "DailyLog",
+      "description": "Daily energy log for a user",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": "string" },
+        "generationKwh": { "type": "number" },
+        "consumptionKwh": { "type": "number" },
+        "weatherStr": { "type": "string", "enum": ["Sunny", "Cloudy", "Rainy"] }
+      },
+      "required": ["id", "date", "generationKwh", "consumptionKwh", "weatherStr"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User profile with preferences and goals",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "consumptionGoalKwh": { "type": "number" },
+        "notificationsEnabled": { "type": "boolean" },
+        "alertOnConsumptionGoal": { "type": "boolean" },
+        "alertOnHighGeneration": { "type": "boolean" },
+        "alertOnRainForecast": { "type": "boolean" },
+        "currency": { "type": "string" }
+      },
+      "required": ["name", "email", "consumptionGoalKwh", "notificationsEnabled", "alertOnConsumptionGoal", "alertOnHighGeneration", "alertOnRainForecast", "currency"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Profile data for a user"
+    },
+    "users/{userId}/logs/{logId}": {
+      "schema": "DailyLog",
+      "description": "Daily logs for a specific user"
+    }
+  }
+}
