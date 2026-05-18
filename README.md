@@ -8,6 +8,21 @@ A professional-grade solar energy monitoring and optimization platform. **Surya 
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/home.jpg" width="30%" alt="Home Screen" />
+  <img src="screenshots/reports.jpg" width="30%" alt="Reports Screen" />
+  <img src="screenshots/ai_chat.jpg" width="30%" alt="AI Chat" />
+</p>
+
+<p align="center">
+  <img src="screenshots/log.jpg" width="30%" alt="Manual Log" />
+  <img src="screenshots/settings.jpg" width="30%" alt="Settings" />
+</p>
+
+---
+
 ## 🚀 Key Features
 
 ### 📊 Intelligent Dashboard
