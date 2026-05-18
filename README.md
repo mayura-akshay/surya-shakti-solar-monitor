@@ -94,7 +94,7 @@ npm install
 
 ### 2. Environment Configuration
 **Web (.env):**
-Create a `.env` file in the root directory:
+Copy `.env.example` to `.env` and add your keys:
 ```env
 VITE_GEMINI_API_KEY=your_gemini_key_here
 VITE_FIREBASE_API_KEY=your_firebase_key
@@ -102,7 +102,7 @@ VITE_FIREBASE_API_KEY=your_firebase_key
 ```
 
 **Android (local.properties):**
-Add the following to `android/local.properties`:
+Copy `android/local.properties.example` to `android/local.properties` and add your key:
 ```properties
 GEMINI_API_KEY=your_gemini_key_here
 ```
