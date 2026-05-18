@@ -1,51 +1,135 @@
-# Surya Shakti Solar Monitor
+# ☀️ Surya Shakti Solar Monitor
 
-A comprehensive solar energy monitoring application built with Capacitor and Jetpack Compose. Features real-time dashboards, energy savings analytics, and AI-powered weather forecasting.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Android](https://img.shields.io/badge/Platform-Android-3DDC84.svg?style=flat&logo=android)](https://www.android.com/)
+[![React](https://img.shields.io/badge/Platform-Web-61DAFB.svg?style=flat&logo=react)](https://reactjs.org/)
 
-## 🚀 Features
+A professional-grade solar energy monitoring and optimization platform. **Surya Shakti** empowers users with real-time data visualization, AI-driven energy insights, and predictive analytics to maximize solar efficiency and financial savings.
 
-- **Real-time Dashboard**: Monitor your solar energy generation and consumption.
-- **Energy Savings Analytics**: Track your financial savings and environmental impact.
-- **AI-Powered Assistance**: Integrated with Google Gemini for intelligent energy optimization advice.
-- **Weather Integration**: Get weather-based generation forecasts.
-- **Cross-Platform**: Built with Capacitor to run on Web and Android.
+---
+
+## 🚀 Key Features
+
+### 📊 Intelligent Dashboard
+- **Real-time Monitoring**: Visualize current solar power generation vs. household consumption.
+- **Historical Trends**: interactive charts for daily, weekly, and monthly energy production.
+- **System Health**: Monitor inverter status and panel efficiency at a glance.
+
+### 🤖 AI Energy Assistant (Powered by Google Gemini)
+- **Smart Recommendations**: Receive personalized advice on when to use heavy appliances based on generation forecasts.
+- **Troubleshooting**: Instant AI support for system maintenance and common solar issues.
+
+### 💰 Financial & Environmental Impact
+- **Savings Tracker**: Calculate real-time monetary savings based on local utility rates.
+- **Carbon Footprint**: Visualize your environmental contribution through CO2 offset metrics and "trees planted" equivalents.
+
+### ☁️ Predictive Weather Integration
+- **Generation Forecasting**: Uses localized weather data to predict solar output for the next 48 hours.
+- **Cloud Cover Alerts**: Stay informed about potential drops in production due to weather changes.
+
+---
 
 ## 🛠 Tech Stack
 
-- **Frontend**: React, TypeScript, Vite, Tailwind CSS
-- **Mobile**: Jetpack Compose (Native Android Components), Capacitor
-- **Backend/Database**: Firebase (Firestore, Auth), Room (Local Storage)
-- **AI**: Google Gemini API
+### Mobile (Native Android)
+- **UI Framework**: Jetpack Compose (Material 3)
+- **Architecture**: MVVM (Model-View-ViewModel)
+- **Local Database**: Room Persistence Library
+- **Background Tasks**: Kotlin Coroutines & Flow
+- **Bridge**: Capacitor for Hybrid Web-Native communication
 
-## 🏁 Getting Started
+### Web Frontend
+- **Framework**: React 18 with TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS / Framer Motion
+- **State Management**: React Hooks & Context API
 
-### Prerequisites
+### Backend & Infrastructure
+- **Authentication**: Firebase Auth (Google Sign-In)
+- **Cloud Database**: Google Cloud Firestore
+- **AI Integration**: Google Generative AI (Gemini Pro)
 
-- Node.js (v18+)
-- Android Studio (for mobile development)
-- Java 21
+---
 
-### Installation
+## 📋 Requirements
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/surya-shakti-solar-monitor.git
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Set up environment variables:
-   - Create a `.env` file in the root and add your `VITE_GEMINI_API_KEY`.
-   - Add your `GEMINI_API_KEY` to `android/local.properties`.
+### Development Environment
+- **Node.js**: v18.x or higher
+- **Android Studio**: Ladybug (2024.2.1) or later
+- **JDK**: Java 21
+- **Gradle**: v8.x
 
-### Running the Web App
+### API Keys & Services
+1. **Google Gemini API**: Required for the AI Chatbot features.
+2. **Firebase Project**:
+   - `google-services.json` for Android.
+   - Firebase Config object for the Web frontend.
+3. **OpenWeatherMap API**: (Optional/Required) for the weather widget data.
 
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone & Install
 ```bash
-npm run dev
+git clone https://github.com/mayura-akshay/surya-shakti-solar-monitor.git
+cd surya-shakti-solar-monitor
+npm install
 ```
 
-### Running the Android App
+### 2. Environment Configuration
+**Web (.env):**
+Create a `.env` file in the root directory:
+```env
+VITE_GEMINI_API_KEY=your_gemini_key_here
+VITE_FIREBASE_API_KEY=your_firebase_key
+# ... other firebase config
+```
 
-1. Sync the project with Gradle in Android Studio.
-2. Run the `app` module on your device or emulator.
+**Android (local.properties):**
+Add the following to `android/local.properties`:
+```properties
+GEMINI_API_KEY=your_gemini_key_here
+```
+
+### 3. Run the Project
+- **Web Development**: `npm run dev`
+- **Android Deployment**: 
+  1. Open the `/android` folder in Android Studio.
+  2. Sync Gradle.
+  3. Click **Run** to deploy to an emulator or physical device.
+
+---
+
+## 📁 Project Structure
+
+```text
+├── android/                # Native Android Project (Jetpack Compose + Capacitor)
+│   ├── app/                # Main Android application module
+│   └── ...
+├── src/                    # React Frontend Source
+│   ├── components/         # Reusable UI components (Dashboard, Chatbot, etc.)
+│   ├── hooks/              # Custom React hooks (ViewModel logic)
+│   ├── lib/                # Third-party service initializations (Firebase)
+│   └── types.ts            # TypeScript definitions
+├── public/                 # Static assets
+└── capacitor.config.ts     # Capacitor configuration
+```
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+## 🤝 Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
