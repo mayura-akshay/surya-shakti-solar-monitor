@@ -266,7 +266,7 @@ export function useSolarViewModel(userId: string | undefined | null) {
     });
 
     try {
-      const apiKey = "AIzaSyA4SvYE2n6Lk54g-f3nBbrqWdzbirbQWHo";
+      const apiKey = "YOUR_GEMINI_API_KEY";
       const ai = new GoogleGenAI(apiKey);
       const report = getSavingsReport();
 
